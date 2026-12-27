@@ -8,7 +8,7 @@
 
 **عداد سرعة، خرائط بدون إنترنت، مشاوير، قرآن، مواقيت صلاة وصيانة لسيارتك**
 
-### [⬇️ تحميل آخر إصدار](https://github.com/hossamxp2025/macar/releases/latest)
+### [🌐 موقع ممشاك](https://mamshak.mamshak-cms.workers.dev) · [⬇️ تحميل آخر إصدار](https://github.com/hossamxp2025/macar/releases/latest)
 
 Android 8.0 أو أحدث · حوالي 60 MB · واجهة عربية
 
