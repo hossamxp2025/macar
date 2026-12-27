@@ -41,6 +41,14 @@ Android 8.0 أو أحدث · حوالي 60 MB · واجهة عربية
 </tr>
 </table>
 
+## المشاركة في التطوير
+
+كود المشروع في مستودع خاص. لو تبي تساعد في تعديله:
+
+### [✋ اطلب المشاركة](https://github.com/hossamxp2025/macar/issues/new?template=access-request.yml)
+
+يلزمك حساب GitHub. صاحب المشروع يراجع الطلب، وإذا وافق توصلك دعوة.
+
 ## التثبيت
 
 1. من [صفحة الإصدارات](https://github.com/hossamxp2025/macar/releases) حمّل ملف `.apk` على الجوال.
