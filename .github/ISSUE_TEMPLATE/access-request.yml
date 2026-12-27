@@ -1,0 +1,31 @@
+name: طلب المشاركة في تطوير ممشاك
+description: اطلب الدخول على كود المشروع (مستودع خاص). صاحب المشروع يراجع الطلب ويرد عليك.
+title: "طلب مشاركة: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        <div dir="rtl">
+
+        **هذا الطلب علني**، فلا تكتب فيه بريدك أو رقمك أو أي معلومة خاصة.
+
+        </div>
+  - type: textarea
+    id: change
+    attributes:
+      label: إيش تبي تعدّل أو تضيف؟
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: خبرتك (أندرويد، HTML/JS، smali...)
+    validations:
+      required: false
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: الشروط
+      options:
+        - label: أوافق إن أي تعديل أرسله يصير ملك صاحب المشروع، وإني ما أنسخ الكود ولا أنشره ولا أشاركه مع أحد.
+          required: true
